@@ -10,14 +10,14 @@ const Footer = () => {
       { text: "Checkout", url: "#" },
       { text: "Contact Us", url: "#" },
     ];
-
     return (
-      <div>
+      <>
         {links.map((link, index) => (
+
+          
           <a
             key={index}
-            className={`text-secondary ${
-              index < links.length - 1 ? "mb-2" : ""
+            className={`text-secondary  mb-2  
             }`}
             href={link.url}
           >
@@ -25,32 +25,33 @@ const Footer = () => {
             {link.text}
           </a>
         ))}
-      </div>
+      </>
     );
   };
 
-  const SocialLinks = () => {
+const SocialLinks = () => {
     const socialLinks = [
-      { icon: "fab fa-twitter", url: "#" },
-      { icon: "fab fa-facebook-f", url: "#" },
-      { icon: "fab fa-linkedin-in", url: "#" },
-      { icon: "fab fa-instagram", url: "#" },
+        { icon: "fab fa-twitter", url: "#" },
+        { icon: "fab fa-facebook-f", url: "#" },
+        { icon: "fab fa-linkedin-in", url: "#" },
+        { icon: "fab fa-instagram", url: "#" }
     ];
 
     return (
-      <div>
-        {socialLinks.map((link, index) => (
-          <a
-            key={index}
-            className="btn btn-primary btn-square mr-2"
-            href={link.url}
-          >
-            <i className={link.icon}></i>
-          </a>
-        ))}
-      </div>
+        <div>
+            {socialLinks.map((link, index) => (
+                <a
+                    key={index}
+                    className="btn btn-primary btn-square mr-2"
+                    href={link.url}
+                >
+                    <i className={link.icon}></i>
+                </a>
+            ))}
+        </div>
     );
-  };
+};
+
 
   return (
     <div className="container-fluid bg-dark text-secondary mt-5 pt-5">
@@ -77,13 +78,13 @@ const Footer = () => {
             <div className="col-md-4 mb-5">
               <h5 className="text-secondary text-uppercase mb-4">Quick Shop</h5>
               <div className="d-flex flex-column justify-content-start">
-                <Pages />
+                <Pages /> 
               </div>
             </div>
             <div className="col-md-4 mb-5">
               <h5 className="text-secondary text-uppercase mb-4">My Account</h5>
               <div className="d-flex flex-column justify-content-start">
-                <Pages />
+                <Pages/>
               </div>
             </div>
             <div className="col-md-4 mb-5">
@@ -105,7 +106,7 @@ const Footer = () => {
                 Follow Us
               </h6>
               <div className="d-flex">
-                <SocialLinks />
+                <SocialLinks/>
               </div>
             </div>
           </div>
